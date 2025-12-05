@@ -1,0 +1,7 @@
+streamlit==1.32.0
+openai==0.28.1  # Downgraded to compatible version
+python-dotenv==1.0.0
+numpy==1.26.4
+chromadb==0.4.22
+pandas==2.2.1
+requests==2.31.0
